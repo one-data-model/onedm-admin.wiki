@@ -1,1 +1,1 @@
-- [ ] foo
+- [ ] Create structure of action list (Carsten Bormann)
