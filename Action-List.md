@@ -1,1 +1,1 @@
-- [ ] Create structure of action list (Carsten Bormann)
+- [x] Create structure of action list (Carsten Bormann)
